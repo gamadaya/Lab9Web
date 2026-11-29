@@ -155,9 +155,9 @@ echo "Sesudah pemanggilan<br>";
 
 **Capture hasil**
 
-![include saat file ada](screenshots/01-include-ada.png)
-![include saat file tidak ada](screenshots/01-include-error.png)
-![require saat file tidak ada](screenshots/01-require-error.png)
+![include saat file ada](Lab9Web/screenshots/01-include-ada.png)
+![include saat file tidak ada](Lab9Web/screenshots/01-include-error.png)
+![require saat file tidak ada](Lab9Web/screenshots/01-require-error.png)
 
 ---
 
@@ -245,8 +245,8 @@ footer { text-align: center; font-size: 14px; }
 
 **Capture hasil**
 
-![Halaman home](screenshots/02-home.png)
-![Halaman about](screenshots/02-about.png)
+![Halaman home](Lab9Web/screenshots/02-home.png)
+![Halaman about](Lab9Web/screenshots/02-about.png)
 
 ---
 
@@ -330,7 +330,7 @@ Fungsi `e()` melakukan *escaping* agar input pengguna tidak dijalankan browser s
 
 **Capture hasil**
 
-![Hasil function](screenshots/03-function.png)
+![Hasil function](Lab9Web/screenshots/03-function.png)
 
 ---
 
@@ -374,7 +374,7 @@ Rentang nilai yang saya tetapkan: A (85 ke atas), B (70-84), C (55-69), D (40-54
 
 **Capture hasil**
 
-![Latihan function](screenshots/04-latihan-function.png)
+![Latihan function](Lab9Web/screenshots/04-latihan-function.png)
 
 ---
 
@@ -384,7 +384,7 @@ Aplikasi CRUD Praktikum 8 disalin sebagai project baru (`lab9_php_modular`), lal
 
 **Capture hasil**
 
-![Struktur direktori di VS Code](screenshots/05-struktur-direktori.png)
+![Struktur direktori di VS Code](Lab9Web/screenshots/05-struktur-direktori.png)
 
 ---
 
@@ -594,7 +594,7 @@ button, .btn { cursor: pointer; }
 
 **Capture hasil**
 
-![Template header dan footer](screenshots/08-template.png)
+![Template header dan footer](Lab9Web/screenshots/08-template.png)
 
 ---
 
@@ -650,8 +650,8 @@ ob_end_flush();
 
 **Capture hasil**
 
-![Dashboard](screenshots/09-route-dashboard.png)
-![Halaman 404](screenshots/09-route-404.png)
+![Dashboard](Lab9Web/screenshots/09-route-dashboard.png)
+![Halaman 404](Lab9Web/screenshots/09-route-404.png)
 
 ---
 
@@ -715,7 +715,7 @@ $result = mysqli_query($conn, 'SELECT * FROM data_barang ORDER BY id_barang');
 
 **Capture hasil**
 
-![Daftar barang](screenshots/10-list.png)
+![Daftar barang](Lab9Web/screenshots/10-list.png)
 
 #### 10.2 Create: `add.php`
 
@@ -802,8 +802,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
 **Capture hasil**
 
-![Form tambah barang](screenshots/10-add.png)
-![Data setelah ditambah](screenshots/10-add-hasil.png)
+![Form tambah barang](Lab9Web/screenshots/10-add.png)
+![Data setelah ditambah](Lab9Web/screenshots/10-add-hasil.png)
 
 #### 10.3 Update: `edit.php`
 
@@ -909,8 +909,8 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
 **Capture hasil**
 
-![Form ubah barang](screenshots/10-edit.png)
-![Data setelah diubah](screenshots/10-edit-hasil.png)
+![Form ubah barang](Lab9Web/screenshots/10-edit.png)
+![Data setelah diubah](Lab9Web/screenshots/10-edit-hasil.png)
 
 #### 10.4 Delete: `delete.php`
 
@@ -942,8 +942,8 @@ exit;
 
 **Capture hasil**
 
-![Konfirmasi hapus](screenshots/10-delete-konfirmasi.png)
-![Data setelah dihapus](screenshots/10-delete-hasil.png)
+![Konfirmasi hapus](Lab9Web/screenshots/10-delete-konfirmasi.png)
+![Data setelah dihapus](Lab9Web/screenshots/10-delete-hasil.png)
 
 ---
 
